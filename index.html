@@ -1,73 +1,441 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#10233f">
-<meta name="description" content="LINKSWOT FIN — Indian business research and financial education.">
-<title>LINKSWOT FIN | Business & Financial Research</title>
-<style>
-:root{--navy:#10233f;--slate:#29445c;--green:#16845b;--gold:#d7a84b;--ink:#1d2939;--muted:#667085;--bg:#f5f7fa;--line:#e5eaf0}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1080px,calc(100% - 32px));margin:auto}
-header{position:sticky;top:0;z-index:5;background:#fffffff2;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:.05em;color:var(--navy);display:flex;align-items:center;gap:10px}.mark{background:var(--navy);color:white;border-radius:10px;padding:6px 9px}.links{display:flex;align-items:center;gap:22px;font-weight:650;color:#475467;font-size:.93rem}.links a:hover{color:var(--green)}.btn{display:inline-block;background:var(--green);color:white;padding:12px 18px;border-radius:30px;font-weight:750;border:0;cursor:pointer}.btn:hover{background:#116d4b}.menu{display:none;background:white;border:1px solid var(--line);padding:8px 12px;border-radius:9px}
-.hero{padding:72px 0;color:white;background:radial-gradient(circle at 85% 10%,#d7a84b35,transparent 28%),linear-gradient(120deg,var(--navy),#1b4d5a)}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}.tag{font-size:.8rem;letter-spacing:.1em;font-weight:800;color:#c8e9d9}.hero h1{font-size:clamp(2.3rem,5vw,4.1rem);line-height:1.08;letter-spacing:-.04em;margin:15px 0}.hero p{color:#d7e2ea;max-width:610px;font-size:1.05rem}.hero .btn{background:var(--gold);color:#17283b}.note{font-size:.8rem;color:#bdcbd5}.panel{background:#ffffff12;border:1px solid #ffffff30;border-radius:20px;padding:24px}.panel h3{margin:0 0 15px}.point{padding:13px 0;border-top:1px solid #ffffff2b}.point b{display:block}.point small{color:#d1dce5}
-section{padding:66px 0}.kicker{color:var(--green);font-size:.78rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}h2{color:var(--navy);font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.2;margin:8px 0}.intro{color:var(--muted);max-width:680px;margin:0 0 28px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:22px}.icon{width:42px;height:42px;border-radius:12px;background:#eaf6f0;color:var(--green);display:grid;place-items:center;font-size:1.2rem}.card h3{color:var(--navy);margin:14px 0 7px;font-size:1.05rem}.card p{margin:0;color:var(--muted);font-size:.91rem}
-.calc-section{background:#edf2f6}.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.box{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 12px 30px #10233f0c}.box h3{margin:0;color:var(--navy)}.sub{color:var(--muted);font-size:.88rem;margin:5px 0 20px}.field{margin:18px 0}.fieldtop{display:flex;justify-content:space-between;gap:10px;font-size:.9rem;font-weight:700}.field output{color:var(--green)}input[type=range]{width:100%;accent-color:var(--green);margin-top:8px}.highlight{background:#eaf6f0;padding:18px;border-radius:14px;margin:15px 0}.highlight span{display:block;color:#47715e;font-size:.85rem;font-weight:700}.highlight strong{font-size:2rem;color:#126744}.row{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:11px 0;color:var(--muted);font-size:.92rem}.row b{color:var(--navy)}.fine{font-size:.77rem;color:#7a8493;margin-top:15px}
-.contact{display:grid;grid-template-columns:1fr .8fr;gap:24px;align-items:center;background:linear-gradient(120deg,var(--navy),#1d4a59);color:white;padding:30px;border-radius:20px}.contact h2{color:white}.contact p{color:#d1dde6}.actions{display:grid;gap:10px}.actions .btn{background:var(--gold);color:#18283a;text-align:center}.outline{border:1px solid #ffffff66;border-radius:30px;text-align:center;padding:11px;color:white;font-weight:700}
-footer{background:#0b1b30;color:#bdcbd5;padding:32px 0 22px}.footrow{display:flex;justify-content:space-between;gap:25px}.footlinks{display:flex;gap:17px;flex-wrap:wrap;font-size:.88rem}.footcopy{font-size:.85rem;color:#aebdca}.disclaimer{border-top:1px solid #ffffff20;margin-top:22px;padding-top:18px;font-size:.78rem;color:#9eafbd}.copyright{font-size:.78rem;color:#8295a5;margin-top:14px}
-@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.menu{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;background:white;padding:18px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.links.open{display:flex}.hero{padding:52px 0}.cards,.calc-grid,.contact{grid-template-columns:1fr}.contact{padding:23px}.footrow{flex-direction:column}section{padding:52px 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07182b">
+  <meta name="description" content="LINKSWOT FIN — Indian financial intelligence, company research and market analysis.">
+  <title>LINKSWOT FIN | Financial Intelligence</title>
+  <style>
+    :root{
+      --navy:#07182b;--navy2:#0d2239;--panel:#102941;--panel2:#142f49;
+      --white:#f7f9fc;--muted:#9aabba;--line:#294158;--green:#21b47e;
+      --red:#ef626c;--gold:#d8ad59;--ink:#15283b;--paper:#fff;
+      --shadow:0 18px 48px rgba(0,0,0,.18);--radius:15px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--navy);color:#eaf0f6;font:14px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}
+    button,input,select{font:inherit}
+    button{cursor:pointer}
+    .shell{width:min(1440px,100%);margin:auto;padding:0 26px}
+    .topbar{position:sticky;top:0;z-index:50;background:rgba(7,24,43,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .topbar-inner{height:72px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:12px;min-width:210px}
+    .brand img{width:auto;height:38px;max-width:165px;object-fit:contain;display:none}
+    .brand-mark{width:38px;height:38px;display:grid;place-items:center;border:1px solid #44617c;border-radius:10px;color:#fff;font-weight:900;background:linear-gradient(145deg,#183c5a,#0b2035)}
+    .brand-name{font-weight:900;letter-spacing:.1em;font-size:14px}
+    .brand-tag{font-size:9px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:1px}
+    .nav{display:flex;align-items:center;gap:5px;flex:1;justify-content:center}
+    .nav a{padding:9px 11px;border-radius:8px;color:#b7c5d2;font-size:12px;font-weight:650;white-space:nowrap}
+    .nav a:hover,.nav a.active{background:#18334c;color:#fff}
+    .header-right{display:flex;align-items:center;gap:12px}
+    .market-status{font-size:11px;color:#c4d0dc;white-space:nowrap}
+    .status-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-right:6px}
+    .menu-btn{display:none;border:1px solid var(--line);background:#102941;color:white;border-radius:8px;padding:8px 11px}
+    .hero{padding:32px 0 22px;background:linear-gradient(180deg,#0c233b 0%,var(--navy) 100%)}
+    .hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+    .eyebrow{color:var(--gold);font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    h1{font-size:clamp(25px,3vw,38px);line-height:1.15;letter-spacing:-.04em;margin:8px 0 6px;color:#fff}
+    .hero p{margin:0;color:#a9bac9;font-size:13px}
+    .date-box{border:1px solid var(--line);border-radius:10px;background:#0b2035;padding:10px 14px;min-width:190px}
+    .date-box small{display:block;color:var(--muted);font-size:9px;text-transform:uppercase;letter-spacing:.12em}
+    .date-box strong{font-size:13px;color:#fff}
+    main{padding:20px 0 60px}
+    .section{margin:0 0 26px;scroll-margin-top:90px}
+    .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:13px}
+    .section-title{font-size:16px;font-weight:800;color:#fff;margin:0}
+    .section-sub{font-size:11px;color:var(--muted);margin-top:3px}
+    .muted{color:var(--muted)}
+    .grid{display:grid;gap:13px}
+    .market-grid{grid-template-columns:repeat(4,1fr)}
+    .metric{background:linear-gradient(145deg,#112b44,#0d2238);border:1px solid var(--line);border-radius:var(--radius);padding:15px 16px;min-height:112px}
+    .metric-top{display:flex;justify-content:space-between;align-items:center;color:#aebdca;font-size:11px}
+    .metric-value{font-size:23px;font-weight:800;letter-spacing:-.03em;margin:8px 0 1px;color:#fff}
+    .metric-change{font-size:11px;font-weight:750}
+    .positive{color:var(--green)!important}.negative{color:var(--red)!important}.neutral{color:var(--gold)!important}
+    .metric-note{font-size:9px;color:#8296a8}
+    .layout-2{display:grid;grid-template-columns:1.25fr .75fr;gap:13px}
+    .panel{background:var(--navy2);border:1px solid var(--line);border-radius:var(--radius);padding:17px;min-width:0}
+    .panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:13px}
+    .panel-head h3{margin:0;color:#fff;font-size:13px}
+    .panel-head span{font-size:10px;color:var(--muted)}
+    .chart-wrap{height:190px;position:relative}
+    canvas{width:100%;height:100%;display:block}
+    .legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:10px;margin-top:8px}
+    .legend i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px}
+    .sector-list{display:grid;gap:11px}
+    .sector-row{display:grid;grid-template-columns:90px 1fr 38px;gap:9px;align-items:center;font-size:10px;color:#c3cfda}
+    .bar{height:6px;background:#203b54;border-radius:99px;overflow:hidden}
+    .bar span{display:block;height:100%;background:var(--green);border-radius:99px}
+    .toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+    .control{background:#0a1d31;border:1px solid var(--line);border-radius:8px;color:#e7eef5;padding:8px 10px;font-size:11px;outline:none}
+    .control::placeholder{color:#7e91a3}
+    .company-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .company-card{background:linear-gradient(150deg,#102941,#0c2035);border:1px solid var(--line);border-radius:13px;padding:15px;min-width:0}
+    .company-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+    .company-identity{display:flex;gap:10px;align-items:center;min-width:0}
+    .company-logo{width:37px;height:37px;flex:0 0 37px;border-radius:10px;background:#1c3a55;border:1px solid #35516a;display:grid;place-items:center;font-weight:900;color:#e8f1f8;font-size:11px}
+    .company-name{font-size:13px;font-weight:800;color:#fff;overflow-wrap:anywhere}
+    .company-sector{font-size:10px;color:var(--muted)}
+    .priority{border:1px solid #5a4b2b;color:#e8c77d;background:#3a321f;padding:4px 7px;border-radius:6px;font-size:9px;white-space:nowrap}
+    .data-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+    .data-cell{background:#0a1d31;border-radius:8px;padding:8px}
+    .data-cell small{display:block;color:#8498aa;font-size:9px}
+    .data-cell b{font-size:11px;color:#dbe5ed}
+    .unavailable{color:#d4b56c!important;font-size:10px!important;font-weight:650}
+    .company-summary{color:#9fb0bf;font-size:10px;min-height:31px}
+    .company-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+    .small-btn{border:1px solid #35516a;background:#17334d;color:#dbe7f0;padding:7px 9px;border-radius:7px;font-size:10px;font-weight:700}
+    .small-btn:hover{background:#234764}
+    .daily-note{background:#102941;border:1px solid #5a4b2b;border-left:3px solid var(--gold);border-radius:10px;padding:11px 13px;color:#b8c6d2;font-size:10px;margin-bottom:13px}
+    .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+    table{border-collapse:collapse;width:100%;min-width:680px;background:#0d2239}
+    th,td{text-align:left;padding:11px 13px;border-bottom:1px solid #223b52;font-size:10px}
+    th{color:#91a4b6;text-transform:uppercase;letter-spacing:.08em;font-size:9px;background:#102941}
+    td{color:#d7e1e9}
+    tr:last-child td{border-bottom:0}
+    .news-list{display:grid;gap:0}
+    .news-item{display:grid;grid-template-columns:72px 1fr auto;gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
+    .news-item:last-child{border-bottom:0}
+    .news-type{font-size:9px;text-transform:uppercase;letter-spacing:.08em;color:var(--gold)}
+    .news-title{font-size:11px;color:#e3ebf2;font-weight:700}
+    .news-desc{font-size:10px;color:#91a5b6;margin-top:3px}
+    .news-time{font-size:9px;color:#8195a7;white-space:nowrap}
+    .empty-state{padding:24px 15px;text-align:center;color:#a9b8c5;border:1px dashed #38516a;border-radius:10px;font-size:11px}
+    .empty-state strong{display:block;color:#e4edf4;margin-bottom:5px}
+    .report-grid{grid-template-columns:repeat(3,1fr)}
+    .report-card{background:#102941;border:1px solid var(--line);border-radius:12px;padding:15px}
+    .report-card small{color:var(--gold);font-size:9px;text-transform:uppercase;letter-spacing:.1em}
+    .report-card h3{font-size:12px;margin:8px 0;color:#fff}
+    .report-card p{font-size:10px;color:#9fb0bf;margin:0}
+    footer{border-top:1px solid var(--line);padding:22px 0 30px;color:#8397a9;font-size:10px}
+    .footer-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .disclaimer{max-width:900px;margin-top:12px;line-height:1.7}
+    .modal{display:none;position:fixed;inset:0;z-index:100;background:#020914c9;align-items:center;justify-content:center;padding:18px}
+    .modal.open{display:flex}
+    .modal-box{width:min(600px,100%);max-height:85vh;overflow:auto;background:#102941;border:1px solid #3a566e;border-radius:15px;padding:20px;box-shadow:var(--shadow)}
+    .modal-head{display:flex;justify-content:space-between;gap:12px;align-items:center}
+    .modal-head h3{margin:0;color:#fff}
+    .close{background:#203b54;border:0;color:white;border-radius:7px;padding:6px 10px}
+    .modal-content{font-size:12px;color:#b8c7d3}
+    @media(max-width:1050px){.nav a{padding:8px 7px;font-size:10px}.brand{min-width:175px}.market-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:760px){
+      .shell{padding:0 15px}.topbar-inner{height:64px}.menu-btn{display:block}
+      .nav{display:none;position:absolute;top:64px;left:0;right:0;background:#091c30;border-bottom:1px solid var(--line);padding:10px 15px;flex-direction:column;align-items:stretch}
+      .nav.open{display:flex}.nav a{font-size:12px;padding:11px}
+      .header-right{margin-left:auto}.market-status{display:none}
+      .hero{padding:25px 0 17px}.hero-row{align-items:flex-start;flex-direction:column}.date-box{width:100%}
+      .layout-2{grid-template-columns:1fr}.company-grid{grid-template-columns:1fr}.report-grid{grid-template-columns:1fr}
+      .section-head{align-items:flex-start;flex-direction:column}.toolbar{width:100%}.toolbar .control{flex:1;min-width:125px}
+      .news-item{grid-template-columns:58px 1fr}.news-time{grid-column:2}
+    }
+    @media(max-width:420px){.market-grid{grid-template-columns:1fr 1fr;gap:8px}.metric{padding:12px;min-height:100px}.metric-value{font-size:18px}.metric-top{font-size:10px}.data-grid{grid-template-columns:1fr 1fr}.data-cell:last-child{grid-column:span 2}}
+  </style>
 </head>
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="#home"><span class="mark">LF</span> LINKSWOT FIN</a>
-<button class="menu" id="menuBtn" aria-expanded="false" aria-label="Toggle menu">☰</button>
-<nav class="links" id="navLinks"><a href="#services">Research Areas</a><a href="#calculator">Calculator</a><a href="#contact">Contact</a><a class="btn" href="https://wa.me/91XXXXXXXXXX" id="navWA" target="_blank" rel="noopener">Chat on WhatsApp</a></nav>
-</div></header>
-<main>
-<section class="hero" id="home"><div class="wrap hero-grid">
-<div><div class="tag">INDIAN BUSINESS & FINANCIAL RESEARCH</div><h1>Understand Businesses. Analyse Markets. Discover Opportunities.</h1><p>Explore Indian companies, business developments, market concepts and financial fundamentals through clear, accessible research and education.</p><a class="btn" href="https://wa.me/91XXXXXXXXXX" id="heroWA" target="_blank" rel="noopener">Chat on WhatsApp ↗</a><p class="note">Independent educational research. No investment promises or guaranteed returns.</p></div>
-<div class="panel"><h3>Our research focus</h3><div class="point"><b>▤ Company fundamentals</b><small>Business models, revenue, profits and risks.</small></div><div class="point"><b>↗ Markets & sectors</b><small>Indian market movements and sector context.</small></div><div class="point"><b>◎ Business developments</b><small>News, competition and emerging opportunities.</small></div></div>
-</div></section>
-<section id="services"><div class="wrap"><div class="kicker">What we cover</div><h2>Research that makes business clearer.</h2><p class="intro">Build your understanding of the business and financial world with practical, easy-to-follow learning resources.</p>
-<div class="cards">
-<article class="card"><div class="icon">▦</div><h3>Company Analysis</h3><p>Learn what companies sell, how they earn money, their financial performance, competitors and key risks.</p></article>
-<article class="card"><div class="icon">◷</div><h3>Daily Business News</h3><p>Understand important business developments and why announcements may matter to a company or sector.</p></article>
-<article class="card"><div class="icon">⌁</div><h3>Market Education</h3><p>Explore Indian market indices, sector movements and common investing and finance terms.</p></article>
-<article class="card"><div class="icon">₹</div><h3>Financial Learning</h3><p>Learn foundational concepts such as saving, compounding, SIPs and personal-finance principles.</p></article>
-</div></div></section>
-<section class="calc-section" id="calculator"><div class="wrap"><div class="kicker">Interactive tool</div><h2>Explore how a monthly SIP may grow.</h2><p class="intro">Adjust the monthly amount, assumed annual return and time period to see an illustrative estimate.</p>
-<div class="calc-grid"><div class="box"><h3>SIP Calculator</h3><p class="sub">Move the sliders to change your inputs.</p>
-<div class="field"><div class="fieldtop"><label for="monthly">Monthly investment</label><output id="monthlyOut">₹5,000</output></div><input id="monthly" type="range" min="500" max="100000" step="500" value="5000"></div>
-<div class="field"><div class="fieldtop"><label for="rate">Expected annual return</label><output id="rateOut">12%</output></div><input id="rate" type="range" min="1" max="20" step=".5" value="12"></div>
-<div class="field"><div class="fieldtop"><label for="years">Investment period</label><output id="yearsOut">10 years</output></div><input id="years" type="range" min="1" max="40" value="10"></div></div>
-<div class="box" aria-live="polite"><h3>Estimated result</h3><p class="sub">Illustration based on your selected inputs.</p><div class="highlight"><span>Estimated future value</span><strong id="future">₹11,61,695</strong></div><div class="row"><span>Total amount invested</span><b id="invested">₹6,00,000</b></div><div class="row"><span>Estimated returns</span><b id="returns">₹5,61,695</b></div><p class="fine">Estimate assumes contributions at the end of each month and monthly compounding. Mutual fund returns are market-linked and not fixed or guaranteed. Taxes, fees and inflation are not included.</p></div></div></div></section>
-<section id="contact"><div class="wrap contact"><div><div class="kicker" style="color:#9be0bd">Get in touch</div><h2>Have a question or research topic in mind?</h2><p>Contact LINKSWOT FIN for general enquiries, feedback or educational research discussions. Do not share passwords, bank details or sensitive identity information over chat.</p></div><div class="actions"><a class="btn" href="https://wa.me/91XXXXXXXXXX" id="contactWA" target="_blank" rel="noopener">Chat on WhatsApp ↗</a><a class="outline" href="mailto:hello@yourdomain.com">hello@yourdomain.com</a><a class="outline" href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></div></div><p class="intro" style="margin:12px 0 0;font-size:.82rem">Location: India. Replace sample contact details with your verified business information before publishing.</p></section>
+<header class="topbar">
+  <div class="shell topbar-inner">
+    <a class="brand" href="#dashboard" aria-label="LINKSWOT FIN home">
+      <!-- Upload your logo to the GitHub repository as logo.png, then set LOGO_PATH below. -->
+      <img id="brandLogo" src="logo.png" alt="LINKSWOT FIN logo">
+      <span class="brand-mark" id="brandFallback">LF</span>
+      <span><span class="brand-name">LINKSWOT FIN</span><span class="brand-tag">Financial Intelligence</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-label="Open navigation">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="#dashboard" class="active">Dashboard</a>
+      <a href="#top10">Top 10 Companies</a>
+      <a href="#analysis">Company Analysis</a>
+      <a href="#news">Business News</a>
+      <a href="#markets">Market Analysis</a>
+      <a href="#reports">Reports</a>
+    </nav>
+    <div class="header-right"><span class="market-status"><i class="status-dot"></i>Live feed not connected</span></div>
+  </div>
+</header>
+
+<section class="hero" id="dashboard">
+  <div class="shell hero-row">
+    <div>
+      <div class="eyebrow">Indian markets · Business intelligence · Research</div>
+      <h1>Understand Businesses. Analyse Markets.<br>Discover Opportunities.</h1>
+      <p>A research-led view of Indian companies, sectors and market developments.</p>
+    </div>
+    <div class="date-box"><small>Daily research date</small><strong id="todayDate">Loading date…</strong><small style="margin-top:5px">Last data sync: <span id="lastSync">Not connected</span></small></div>
+  </div>
+</section>
+
+<main class="shell">
+  <section class="section" aria-label="Market overview">
+    <div class="section-head"><div><h2 class="section-title">Market Overview</h2><div class="section-sub">Indian benchmark indices · Live values require a connected market-data provider</div></div><span class="muted" style="font-size:10px">NSE / BSE</span></div>
+    <div class="grid market-grid" id="marketCards">
+      <article class="metric"><div class="metric-top">NIFTY 50 <span>INDEX</span></div><div class="metric-value unavailable">Data unavailable</div><div class="metric-note">Connect market data API</div></article>
+      <article class="metric"><div class="metric-top">SENSEX <span>INDEX</span></div><div class="metric-value unavailable">Data unavailable</div><div class="metric-note">Connect market data API</div></article>
+      <article class="metric"><div class="metric-top">BANK NIFTY <span>INDEX</span></div><div class="metric-value unavailable">Data unavailable</div><div class="metric-note">Connect market data API</div></article>
+      <article class="metric"><div class="metric-top">NIFTY IT <span>INDEX</span></div><div class="metric-value unavailable">Data unavailable</div><div class="metric-note">Connect market data API</div></article>
+    </div>
+  </section>
+
+  <section class="section layout-2" id="markets">
+    <div class="panel">
+      <div class="panel-head"><h3>Market Performance</h3><span>Illustrative chart area · No live feed</span></div>
+      <div class="chart-wrap"><canvas id="marketChart" aria-label="Market performance chart placeholder"></canvas></div>
+      <div class="legend"><span><i style="background:var(--green)"></i>Positive movement</span><span><i style="background:var(--red)"></i>Negative movement</span><span>Chart activates when verified data is connected</span></div>
+    </div>
+    <div class="panel">
+      <div class="panel-head"><h3>Sector Monitor</h3><span>Daily change</span></div>
+      <div class="empty-state"><strong>Sector data currently unavailable</strong>Connect a verified NSE/BSE market-data source to display sector performance, gainers and laggards.</div>
+    </div>
+  </section>
+
+  <section class="section" id="top10">
+    <div class="section-head">
+      <div><h2 class="section-title">Daily Top 10 Companies</h2><div class="section-sub">Daily research selection across key Indian industries</div></div>
+      <div class="toolbar">
+        <input class="control" id="companySearch" type="search" placeholder="Search company or sector…" aria-label="Search companies">
+        <button class="small-btn" id="compareSelected">Compare selected (0)</button>
+      </div>
+    </div>
+    <div class="daily-note"><b>Daily selection policy:</b> Companies should be selected using verified, current business developments and financial disclosures. This static GitHub version does not invent a daily ranking. Until a trusted data/API backend is connected, company news, financial values, stock performance and priority scores are shown as unavailable.</div>
+    <div class="company-grid" id="companyGrid">
+      <div class="empty-state"><strong>Loading daily company research…</strong>Please wait.</div>
+    </div>
+  </section>
+
+  <section class="section layout-2" id="analysis">
+    <div class="panel">
+      <div class="panel-head"><h3>Company Analysis</h3><span>Fundamental research</span></div>
+      <div class="table-wrap"><table><thead><tr><th>Research metric</th><th>Latest value</th><th>Source status</th></tr></thead><tbody>
+        <tr><td>Revenue</td><td class="unavailable">Data currently unavailable</td><td>Awaiting source</td></tr>
+        <tr><td>Net profit</td><td class="unavailable">Data currently unavailable</td><td>Awaiting source</td></tr>
+        <tr><td>Debt / liabilities</td><td class="unavailable">Data currently unavailable</td><td>Awaiting source</td></tr>
+        <tr><td>Cash flow</td><td class="unavailable">Data currently unavailable</td><td>Awaiting source</td></tr>
+        <tr><td>Auditor observations</td><td class="unavailable">Data currently unavailable</td><td>Awaiting source</td></tr>
+      </tbody></table></div>
+    </div>
+    <div class="panel">
+      <div class="panel-head"><h3>Research Checklist</h3><span>Company due diligence</span></div>
+      <div class="sector-list">
+        <div class="point"><b>Business model</b><small>Products, customers and revenue sources.</small></div>
+        <div class="point"><b>Financial quality</b><small>Revenue growth, margins, cash flow and debt.</small></div>
+        <div class="point"><b>Competitive position</b><small>Competitors, market share and industry trends.</small></div>
+        <div class="point"><b>Risk assessment</b><small>Regulatory, operational and governance risks.</small></div>
+        <div class="point"><b>Source verification</b><small>Annual reports, exchange filings and official releases.</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="section-head"><div><h2 class="section-title">Business News & Developments</h2><div class="section-sub">Company announcements, results, contracts, expansion and policy updates</div></div><span class="muted" style="font-size:10px">Verified sources only</span></div>
+    <div class="panel"><div class="news-list" id="newsList"><div class="empty-state"><strong>No verified news feed connected</strong>Connect an approved news or company-disclosure API. News headlines and publication dates will appear here after integration.</div></div></div>
+  </section>
+
+  <section class="section" id="reports">
+    <div class="section-head"><div><h2 class="section-title">Research Reports</h2><div class="section-sub">Structured weekly and company-level research</div></div></div>
+    <div class="grid report-grid">
+      <article class="report-card"><small>Daily brief</small><h3>Top 10 Company Research</h3><p>Daily selection, verified developments, financial snapshot and research priority.</p></article>
+      <article class="report-card"><small>Weekly review</small><h3>Sector Leaders & Laggards</h3><p>Sector performance, major announcements, earnings and upcoming events.</p></article>
+      <article class="report-card"><small>Deep dive</small><h3>Company Fundamental Report</h3><p>Business model, financial statements, competitors, opportunities and risks.</p></article>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap"><div class="footrow"><div><a class="brand" href="#home"><span class="mark">LF</span> LINKSWOT FIN</a><p class="footcopy">Understand Businesses. Analyse Markets. Discover Opportunities.<br>Research Before You Decide.</p></div><div class="footlinks"><a href="#services">Research Areas</a><a href="#calculator">Calculator</a><a href="#contact">Contact</a><a href="mailto:hello@yourdomain.com">Privacy Enquiries</a></div></div>
-<div class="disclaimer"><b>Educational disclaimer:</b> LINKSWOT FIN provides general information and educational research only. Website content is not investment, tax, legal or financial advice, and is not a recommendation to buy, sell or hold any security or financial product. Investments are subject to market risk, including possible loss of principal. Verify information from official sources and consider your own circumstances before making financial decisions.<br><br><b>Privacy note:</b> This static website does not collect or store form submissions or personal data. WhatsApp, phone and email links open third-party services whose privacy practices apply. Do not send sensitive financial or identity information through this page.</div>
-<div class="copyright">© <span id="year"></span> LINKSWOT FIN. All rights reserved.</div></div></footer>
+
+<footer><div class="shell">
+  <div class="footer-row"><b style="color:#e9f0f5;letter-spacing:.1em">LINKSWOT FIN</b><span>Understand Businesses. Analyse Markets. Discover Opportunities.</span><span>Research Before You Decide.</span></div>
+  <div class="disclaimer"><b>Disclaimer:</b> LINKSWOT FIN is an educational and informational research platform. Content is not investment advice, a research recommendation, or a solicitation to buy, sell or hold any security. Research priority scores, when provided by a connected system, are analytical sorting aids and not buy/sell ratings. Market investments involve risk. Verify information with official NSE, BSE, SEBI, RBI and company disclosures before making decisions. Data may be delayed or unavailable. No returns are guaranteed.</div>
+  <div style="margin-top:12px">© <span id="year"></span> LINKSWOT FIN. All rights reserved.</div>
+</div></footer>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box"><div class="modal-head"><h3 id="modalTitle">Company information</h3><button class="close" id="closeModal" aria-label="Close">✕</button></div><div class="modal-content" id="modalContent"></div></div>
+</div>
+
 <script>
-// Replace this sample link with your real WhatsApp number, e.g. https://wa.me/919876543210
-const WHATSAPP_LINK = "https://wa.me/91XXXXXXXXXX";
-["navWA","heroWA","contactWA"].forEach(id => document.getElementById(id).href = WHATSAPP_LINK);
-const monthly=document.getElementById("monthly"), rate=document.getElementById("rate"), years=document.getElementById("years");
-const inr=n=>new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0}).format(Math.round(n));
-function updateSIP(){
- const p=Number(monthly.value), annual=Number(rate.value), months=Number(years.value)*12, r=annual/1200;
- const fv=r===0?p*months:p*((Math.pow(1+r,months)-1)/r);
- const invested=p*months;
- document.getElementById("monthlyOut").textContent=inr(p);
- document.getElementById("rateOut").textContent=annual+"%";
- document.getElementById("yearsOut").textContent=years.value+(years.value==="1"?" year":" years");
- document.getElementById("future").textContent=inr(fv);
- document.getElementById("invested").textContent=inr(invested);
- document.getElementById("returns").textContent=inr(fv-invested);
+/*
+  LINKSWOT FIN — GitHub Pages frontend
+  ------------------------------------
+  1) Add your logo file to this repository (example: logo.png).
+  2) Set LOGO_PATH below to its exact filename/path.
+  3) For automatic daily company selection, market prices, news and financials,
+     build a backend/API that returns the documented JSON structure below.
+  4) Never put private API keys in this public HTML file or GitHub repository.
+
+  Expected API response:
+  {
+    "asOf": "2026-12-07T09:30:00+05:30",
+    "companies": [{
+      "name":"Example Ltd","symbol":"EXAMPLE","sector":"Banking & Finance",
+      "latestNews":"Verified headline","newsSource":"https://...",
+      "revenue":"₹...","netProfit":"₹...","positive":"...",
+      "risks":"...","competitors":["Company A","Company B"],
+      "stockChange":"+1.25%","whyResearch":"...",
+      "priorityScore":78,"scoreExplanation":"..."
+    }],
+    "news": [{"title":"...","summary":"...","source":"...","url":"...","publishedAt":"...","sentiment":"positive"}],
+    "indices":[{"name":"NIFTY 50","value":"...","change":"+0.5%","direction":"positive"}]
+  }
+*/
+const LOGO_PATH = "logo.png";
+const API_BASE_URL = ""; // Example: "https://your-secure-api.example.com"
+const DAILY_ENDPOINT = "/api/daily-dashboard";
+
+const SECTORS = [
+  {name:"Banking & Finance",short:"BF"},
+  {name:"IT & Technology",short:"IT"},
+  {name:"Automobile",short:"AU"},
+  {name:"FMCG",short:"FC"},
+  {name:"Pharma",short:"PH"},
+  {name:"Hotels & Hospitality",short:"HH"},
+  {name:"Energy",short:"EN"},
+  {name:"Infrastructure",short:"IN"},
+  {name:"Fintech",short:"FT"},
+  {name:"E-commerce",short:"EC"}
+];
+let dailyCompanies = [];
+let selectedForCompare = new Set();
+
+const $ = (id) => document.getElementById(id);
+const today = new Intl.DateTimeFormat("en-IN",{weekday:"long",day:"2-digit",month:"long",year:"numeric",timeZone:"Asia/Kolkata"}).format(new Date());
+$("todayDate").textContent = today;
+$("year").textContent = new Date().getFullYear();
+
+// Keep the user's own logo. If the image is absent, show a simple text fallback.
+const logo = $("brandLogo");
+logo.src = LOGO_PATH;
+logo.addEventListener("load",()=>{logo.style.display="block";$("brandFallback").style.display="none";});
+logo.addEventListener("error",()=>{logo.style.display="none";$("brandFallback").style.display="grid";});
+
+function escapeHTML(value=""){
+  return String(value).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
 }
-[monthly,rate,years].forEach(el=>el.addEventListener("input",updateSIP));updateSIP();
-const menuBtn=document.getElementById("menuBtn"),nav=document.getElementById("navLinks");
+function renderCompanies(companies){
+  dailyCompanies = Array.isArray(companies) ? companies.slice(0,10) : [];
+  const grid = $("companyGrid");
+  if(!dailyCompanies.length){
+    grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1"><strong>Daily company data currently unavailable</strong>No verified daily selection has been returned by the data service. Connect the secure API to populate the Top 10 list.</div>`;
+    return;
+  }
+  grid.innerHTML = dailyCompanies.map((c,i)=>{
+    const score = Number.isFinite(Number(c.priorityScore)) ? `${Math.max(0,Math.min(100,Number(c.priorityScore)))}/100` : "Unavailable";
+    const initials = (c.symbol || c.name || "CO").slice(0,2).toUpperCase();
+    const safeName = escapeHTML(c.name || "Company name unavailable");
+    return `<article class="company-card">
+      <div class="company-top"><div class="company-identity"><div class="company-logo">${escapeHTML(initials)}</div><div><div class="company-name">${i+1}. ${safeName}</div><div class="company-sector">${escapeHTML(c.sector || "Sector unavailable")}</div></div></div><span class="priority">Research ${escapeHTML(score)}</span></div>
+      <div class="data-grid">
+        <div class="data-cell"><small>Revenue</small><b class="${c.revenue?"":"unavailable"}">${escapeHTML(c.revenue || "Unavailable")}</b></div>
+        <div class="data-cell"><small>Net profit</small><b class="${c.netProfit?"":"unavailable"}">${escapeHTML(c.netProfit || "Unavailable")}</b></div>
+        <div class="data-cell"><small>Stock performance</small><b class="${String(c.stockChange||"").startsWith("+")?"positive":String(c.stockChange||"").startsWith("-")?"negative":"unavailable"}">${escapeHTML(c.stockChange || "Unavailable")}</b></div>
+      </div>
+      <div class="company-summary">${escapeHTML(c.whyResearch || c.latestNews || "Verified company research details are currently unavailable.")}</div>
+      <div class="company-actions">
+        <button class="small-btn" data-action="analysis" data-index="${i}">View Full Analysis</button>
+        <button class="small-btn" data-action="news" data-index="${i}">Read Latest News</button>
+        <button class="small-btn" data-action="compare" data-index="${i}">${selectedForCompare.has(i)?"✓ Selected":"Compare"}</button>
+      </div>
+    </article>`;
+  }).join("");
+  updateCompareButton();
+}
+function updateCompareButton(){
+  $("compareSelected").textContent = `Compare selected (${selectedForCompare.size})`;
+}
+function showCompanyModal(index,mode){
+  const c=dailyCompanies[index]; if(!c)return;
+  $("modalTitle").textContent = `${c.name || "Company"} — ${mode==="news"?"Latest News":mode==="compare"?"Comparison":"Company Analysis"}`;
+  if(mode==="news"){
+    $("modalContent").innerHTML = `<p><b>Latest news:</b> ${escapeHTML(c.latestNews || "Data currently unavailable.")}</p><p><b>Source:</b> ${c.newsSource?`<a href="${escapeHTML(c.newsSource)}" target="_blank" rel="noopener">Open source ↗</a>`:"Source link unavailable."}</p>`;
+  } else {
+    const list = [
+      ["Sector",c.sector],["Revenue",c.revenue],["Net profit",c.netProfit],
+      ["Positive developments",c.positive],["Negative developments & risks",c.risks],
+      ["Competitors",Array.isArray(c.competitors)?c.competitors.join(", "):c.competitors],
+      ["Stock performance",c.stockChange],["Why research this company",c.whyResearch],
+      ["Research priority score",c.priorityScore!==undefined?`${c.priorityScore}/100`:"Unavailable"],
+      ["Score explanation",c.scoreExplanation]
+    ];
+    $("modalContent").innerHTML = list.map(([k,v])=>`<p><b>${escapeHTML(k)}:</b> ${escapeHTML(v || "Data currently unavailable.")}</p>`).join("");
+  }
+  $("infoModal").classList.add("open");
+}
+$("companyGrid").addEventListener("click",e=>{
+  const btn=e.target.closest("button[data-action]");if(!btn)return;
+  const i=Number(btn.dataset.index),action=btn.dataset.action;
+  if(action==="compare"){
+    selectedForCompare.has(i)?selectedForCompare.delete(i):selectedForCompare.add(i);
+    renderCompanies(dailyCompanies);
+  }else showCompanyModal(i,action);
+});
+$("compareSelected").addEventListener("click",()=>{
+  const chosen=[...selectedForCompare].map(i=>dailyCompanies[i]).filter(Boolean);
+  if(chosen.length<2){
+    $("modalTitle").textContent="Compare companies";
+    $("modalContent").textContent="Select at least two companies using the Compare button on their cards.";
+  }else{
+    $("modalTitle").textContent="Company comparison";
+    const rows=[["Company",c=>c.name],["Sector",c=>c.sector],["Revenue",c=>c.revenue],["Net profit",c=>c.netProfit],["Stock performance",c=>c.stockChange],["Research score",c=>c.priorityScore===undefined?"Unavailable":`${c.priorityScore}/100`]];
+    $("modalContent").innerHTML=rows.map(([label,get])=>`<p><b>${escapeHTML(label)}:</b> ${chosen.map(c=>escapeHTML(get(c)||"Unavailable")).join(" &nbsp; | &nbsp; ")}</p>`).join("");
+  }
+  $("infoModal").classList.add("open");
+});
+$("closeModal").addEventListener("click",()=>$("infoModal").classList.remove("open"));
+$("infoModal").addEventListener("click",e=>{if(e.target===$("infoModal"))$("infoModal").classList.remove("open");});
+$("companySearch").addEventListener("input",e=>{
+  const q=e.target.value.toLowerCase().trim();
+  const cards=[...$("companyGrid").children];
+  cards.forEach(card=>{card.style.display=card.textContent.toLowerCase().includes(q)?"":"none";});
+});
+function renderNews(news){
+  if(!Array.isArray(news)||!news.length)return;
+  $("newsList").innerHTML=news.map(n=>`<article class="news-item">
+    <div class="news-type">${escapeHTML(n.sentiment||"Update")}</div>
+    <div><div class="news-title">${escapeHTML(n.title||"Headline unavailable")}</div><div class="news-desc">${escapeHTML(n.summary||"")}${n.source?` · ${escapeHTML(n.source)}`:""}</div></div>
+    <div class="news-time">${escapeHTML(n.publishedAt||"Date unavailable")}${n.url?`<br><a href="${escapeHTML(n.url)}" target="_blank" rel="noopener">Source ↗</a>`:""}</div>
+  </article>`).join("");
+}
+function renderIndices(indices){
+  if(!Array.isArray(indices)||!indices.length)return;
+  $("marketCards").innerHTML=indices.slice(0,4).map(item=>{
+    const dir=item.direction==="positive"?"positive":item.direction==="negative"?"negative":"neutral";
+    return `<article class="metric"><div class="metric-top">${escapeHTML(item.name||"Index")}<span>INDEX</span></div><div class="metric-value">${escapeHTML(item.value||"Unavailable")}</div><div class="metric-change ${dir}">${escapeHTML(item.change||"Change unavailable")}</div><div class="metric-note">Source: connected market data provider</div></article>`;
+  }).join("");
+}
+async function loadDailyDashboard(){
+  if(!API_BASE_URL){
+    renderCompanies([]);
+    return;
+  }
+  try{
+    const response=await fetch(API_BASE_URL+DAILY_ENDPOINT,{headers:{"Accept":"application/json"},cache:"no-store"});
+    if(!response.ok)throw new Error("Dashboard API request failed");
+    const data=await response.json();
+    renderCompanies(data.companies);
+    renderNews(data.news);
+    renderIndices(data.indices);
+    $("lastSync").textContent=data.asOf?new Date(data.asOf).toLocaleString("en-IN",{timeZone:"Asia/Kolkata"}):"Timestamp unavailable";
+  }catch(error){
+    renderCompanies([]);
+    $("lastSync").textContent="Sync failed";
+    console.error("LINKSWOT FIN data service:",error);
+  }
+}
+
+// Simple decorative chart grid. It intentionally contains no fabricated market values.
+function drawChart(){
+  const canvas=$("marketChart"),ctx=canvas.getContext("2d"),rect=canvas.getBoundingClientRect(),dpr=window.devicePixelRatio||1;
+  canvas.width=Math.max(1,rect.width*dpr);canvas.height=Math.max(1,rect.height*dpr);ctx.scale(dpr,dpr);
+  const w=rect.width,h=rect.height;ctx.clearRect(0,0,w,h);
+  ctx.strokeStyle="#294158";ctx.lineWidth=1;
+  for(let y=22;y<h;y+=38){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke();}
+  ctx.fillStyle="#8da1b3";ctx.font="11px system-ui";ctx.fillText("Connect verified market data to display index history",12,h/2);
+}
+window.addEventListener("resize",drawChart);
+const menuBtn=$("menuBtn"),nav=$("mainNav");
 menuBtn.addEventListener("click",()=>{const open=nav.classList.toggle("open");menuBtn.setAttribute("aria-expanded",String(open));menuBtn.textContent=open?"✕":"☰";});
 nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");menuBtn.textContent="☰";}));
-document.getElementById("year").textContent=new Date().getFullYear();
+drawChart();
+loadDailyDashboard();
 </script>
-</body></html>
+</body>
+</html>
