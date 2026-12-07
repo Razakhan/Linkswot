@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10233f">
+<meta name="description" content="LINKSWOT FIN — Indian business research and financial education.">
+<title>LINKSWOT FIN | Business & Financial Research</title>
+<style>
+:root{--navy:#10233f;--slate:#29445c;--green:#16845b;--gold:#d7a84b;--ink:#1d2939;--muted:#667085;--bg:#f5f7fa;--line:#e5eaf0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1080px,calc(100% - 32px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#fffffff2;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:.05em;color:var(--navy);display:flex;align-items:center;gap:10px}.mark{background:var(--navy);color:white;border-radius:10px;padding:6px 9px}.links{display:flex;align-items:center;gap:22px;font-weight:650;color:#475467;font-size:.93rem}.links a:hover{color:var(--green)}.btn{display:inline-block;background:var(--green);color:white;padding:12px 18px;border-radius:30px;font-weight:750;border:0;cursor:pointer}.btn:hover{background:#116d4b}.menu{display:none;background:white;border:1px solid var(--line);padding:8px 12px;border-radius:9px}
+.hero{padding:72px 0;color:white;background:radial-gradient(circle at 85% 10%,#d7a84b35,transparent 28%),linear-gradient(120deg,var(--navy),#1b4d5a)}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}.tag{font-size:.8rem;letter-spacing:.1em;font-weight:800;color:#c8e9d9}.hero h1{font-size:clamp(2.3rem,5vw,4.1rem);line-height:1.08;letter-spacing:-.04em;margin:15px 0}.hero p{color:#d7e2ea;max-width:610px;font-size:1.05rem}.hero .btn{background:var(--gold);color:#17283b}.note{font-size:.8rem;color:#bdcbd5}.panel{background:#ffffff12;border:1px solid #ffffff30;border-radius:20px;padding:24px}.panel h3{margin:0 0 15px}.point{padding:13px 0;border-top:1px solid #ffffff2b}.point b{display:block}.point small{color:#d1dce5}
+section{padding:66px 0}.kicker{color:var(--green);font-size:.78rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}h2{color:var(--navy);font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.2;margin:8px 0}.intro{color:var(--muted);max-width:680px;margin:0 0 28px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:22px}.icon{width:42px;height:42px;border-radius:12px;background:#eaf6f0;color:var(--green);display:grid;place-items:center;font-size:1.2rem}.card h3{color:var(--navy);margin:14px 0 7px;font-size:1.05rem}.card p{margin:0;color:var(--muted);font-size:.91rem}
+.calc-section{background:#edf2f6}.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.box{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 12px 30px #10233f0c}.box h3{margin:0;color:var(--navy)}.sub{color:var(--muted);font-size:.88rem;margin:5px 0 20px}.field{margin:18px 0}.fieldtop{display:flex;justify-content:space-between;gap:10px;font-size:.9rem;font-weight:700}.field output{color:var(--green)}input[type=range]{width:100%;accent-color:var(--green);margin-top:8px}.highlight{background:#eaf6f0;padding:18px;border-radius:14px;margin:15px 0}.highlight span{display:block;color:#47715e;font-size:.85rem;font-weight:700}.highlight strong{font-size:2rem;color:#126744}.row{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:11px 0;color:var(--muted);font-size:.92rem}.row b{color:var(--navy)}.fine{font-size:.77rem;color:#7a8493;margin-top:15px}
+.contact{display:grid;grid-template-columns:1fr .8fr;gap:24px;align-items:center;background:linear-gradient(120deg,var(--navy),#1d4a59);color:white;padding:30px;border-radius:20px}.contact h2{color:white}.contact p{color:#d1dde6}.actions{display:grid;gap:10px}.actions .btn{background:var(--gold);color:#18283a;text-align:center}.outline{border:1px solid #ffffff66;border-radius:30px;text-align:center;padding:11px;color:white;font-weight:700}
+footer{background:#0b1b30;color:#bdcbd5;padding:32px 0 22px}.footrow{display:flex;justify-content:space-between;gap:25px}.footlinks{display:flex;gap:17px;flex-wrap:wrap;font-size:.88rem}.footcopy{font-size:.85rem;color:#aebdca}.disclaimer{border-top:1px solid #ffffff20;margin-top:22px;padding-top:18px;font-size:.78rem;color:#9eafbd}.copyright{font-size:.78rem;color:#8295a5;margin-top:14px}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.menu{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;background:white;padding:18px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.links.open{display:flex}.hero{padding:52px 0}.cards,.calc-grid,.contact{grid-template-columns:1fr}.contact{padding:23px}.footrow{flex-direction:column}section{padding:52px 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="mark">LF</span> LINKSWOT FIN</a>
+<button class="menu" id="menuBtn" aria-expanded="false" aria-label="Toggle menu">☰</button>
+<nav class="links" id="navLinks"><a href="#services">Research Areas</a><a href="#calculator">Calculator</a><a href="#contact">Contact</a><a class="btn" href="https://wa.me/91XXXXXXXXXX" id="navWA" target="_blank" rel="noopener">Chat on WhatsApp</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="tag">INDIAN BUSINESS & FINANCIAL RESEARCH</div><h1>Understand Businesses. Analyse Markets. Discover Opportunities.</h1><p>Explore Indian companies, business developments, market concepts and financial fundamentals through clear, accessible research and education.</p><a class="btn" href="https://wa.me/91XXXXXXXXXX" id="heroWA" target="_blank" rel="noopener">Chat on WhatsApp ↗</a><p class="note">Independent educational research. No investment promises or guaranteed returns.</p></div>
+<div class="panel"><h3>Our research focus</h3><div class="point"><b>▤ Company fundamentals</b><small>Business models, revenue, profits and risks.</small></div><div class="point"><b>↗ Markets & sectors</b><small>Indian market movements and sector context.</small></div><div class="point"><b>◎ Business developments</b><small>News, competition and emerging opportunities.</small></div></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="kicker">What we cover</div><h2>Research that makes business clearer.</h2><p class="intro">Build your understanding of the business and financial world with practical, easy-to-follow learning resources.</p>
+<div class="cards">
+<article class="card"><div class="icon">▦</div><h3>Company Analysis</h3><p>Learn what companies sell, how they earn money, their financial performance, competitors and key risks.</p></article>
+<article class="card"><div class="icon">◷</div><h3>Daily Business News</h3><p>Understand important business developments and why announcements may matter to a company or sector.</p></article>
+<article class="card"><div class="icon">⌁</div><h3>Market Education</h3><p>Explore Indian market indices, sector movements and common investing and finance terms.</p></article>
+<article class="card"><div class="icon">₹</div><h3>Financial Learning</h3><p>Learn foundational concepts such as saving, compounding, SIPs and personal-finance principles.</p></article>
+</div></div></section>
+<section class="calc-section" id="calculator"><div class="wrap"><div class="kicker">Interactive tool</div><h2>Explore how a monthly SIP may grow.</h2><p class="intro">Adjust the monthly amount, assumed annual return and time period to see an illustrative estimate.</p>
+<div class="calc-grid"><div class="box"><h3>SIP Calculator</h3><p class="sub">Move the sliders to change your inputs.</p>
+<div class="field"><div class="fieldtop"><label for="monthly">Monthly investment</label><output id="monthlyOut">₹5,000</output></div><input id="monthly" type="range" min="500" max="100000" step="500" value="5000"></div>
+<div class="field"><div class="fieldtop"><label for="rate">Expected annual return</label><output id="rateOut">12%</output></div><input id="rate" type="range" min="1" max="20" step=".5" value="12"></div>
+<div class="field"><div class="fieldtop"><label for="years">Investment period</label><output id="yearsOut">10 years</output></div><input id="years" type="range" min="1" max="40" value="10"></div></div>
+<div class="box" aria-live="polite"><h3>Estimated result</h3><p class="sub">Illustration based on your selected inputs.</p><div class="highlight"><span>Estimated future value</span><strong id="future">₹11,61,695</strong></div><div class="row"><span>Total amount invested</span><b id="invested">₹6,00,000</b></div><div class="row"><span>Estimated returns</span><b id="returns">₹5,61,695</b></div><p class="fine">Estimate assumes contributions at the end of each month and monthly compounding. Mutual fund returns are market-linked and not fixed or guaranteed. Taxes, fees and inflation are not included.</p></div></div></div></section>
+<section id="contact"><div class="wrap contact"><div><div class="kicker" style="color:#9be0bd">Get in touch</div><h2>Have a question or research topic in mind?</h2><p>Contact LINKSWOT FIN for general enquiries, feedback or educational research discussions. Do not share passwords, bank details or sensitive identity information over chat.</p></div><div class="actions"><a class="btn" href="https://wa.me/91XXXXXXXXXX" id="contactWA" target="_blank" rel="noopener">Chat on WhatsApp ↗</a><a class="outline" href="mailto:hello@yourdomain.com">hello@yourdomain.com</a><a class="outline" href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></div></div><p class="intro" style="margin:12px 0 0;font-size:.82rem">Location: India. Replace sample contact details with your verified business information before publishing.</p></section>
+</main>
+<footer><div class="wrap"><div class="footrow"><div><a class="brand" href="#home"><span class="mark">LF</span> LINKSWOT FIN</a><p class="footcopy">Understand Businesses. Analyse Markets. Discover Opportunities.<br>Research Before You Decide.</p></div><div class="footlinks"><a href="#services">Research Areas</a><a href="#calculator">Calculator</a><a href="#contact">Contact</a><a href="mailto:hello@yourdomain.com">Privacy Enquiries</a></div></div>
+<div class="disclaimer"><b>Educational disclaimer:</b> LINKSWOT FIN provides general information and educational research only. Website content is not investment, tax, legal or financial advice, and is not a recommendation to buy, sell or hold any security or financial product. Investments are subject to market risk, including possible loss of principal. Verify information from official sources and consider your own circumstances before making financial decisions.<br><br><b>Privacy note:</b> This static website does not collect or store form submissions or personal data. WhatsApp, phone and email links open third-party services whose privacy practices apply. Do not send sensitive financial or identity information through this page.</div>
+<div class="copyright">© <span id="year"></span> LINKSWOT FIN. All rights reserved.</div></div></footer>
+<script>
+// Replace this sample link with your real WhatsApp number, e.g. https://wa.me/919876543210
+const WHATSAPP_LINK = "https://wa.me/91XXXXXXXXXX";
+["navWA","heroWA","contactWA"].forEach(id => document.getElementById(id).href = WHATSAPP_LINK);
+const monthly=document.getElementById("monthly"), rate=document.getElementById("rate"), years=document.getElementById("years");
+const inr=n=>new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0}).format(Math.round(n));
+function updateSIP(){
+ const p=Number(monthly.value), annual=Number(rate.value), months=Number(years.value)*12, r=annual/1200;
+ const fv=r===0?p*months:p*((Math.pow(1+r,months)-1)/r);
+ const invested=p*months;
+ document.getElementById("monthlyOut").textContent=inr(p);
+ document.getElementById("rateOut").textContent=annual+"%";
+ document.getElementById("yearsOut").textContent=years.value+(years.value==="1"?" year":" years");
+ document.getElementById("future").textContent=inr(fv);
+ document.getElementById("invested").textContent=inr(invested);
+ document.getElementById("returns").textContent=inr(fv-invested);
+}
+[monthly,rate,years].forEach(el=>el.addEventListener("input",updateSIP));updateSIP();
+const menuBtn=document.getElementById("menuBtn"),nav=document.getElementById("navLinks");
+menuBtn.addEventListener("click",()=>{const open=nav.classList.toggle("open");menuBtn.setAttribute("aria-expanded",String(open));menuBtn.textContent=open?"✕":"☰";});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");menuBtn.textContent="☰";}));
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body></html>
